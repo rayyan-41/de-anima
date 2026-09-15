@@ -1,0 +1,3 @@
+Excerpts to add:
+
+"I see nothing in any animal but an ingenious machine, to which nature hath given sense to wind itself up, and to guard itself to a certain degree, against anything that might tend to disorder or destroy it. I perceive exactly the same things in the human machine, with this difference, that in the operations of the brute, nature is the sole agent, whereas man has some share in his own operations, in his character as a free agent. The one chooses and refuses by instinct, the other by an act of free will: hence the brute cannot deviate from the rule prescribed to it, even when it would be advantageous for it to do so; and on the contrary, man frequently deviates from such rules to his own prejudice" - Jean-Jacques Rousseau. 
