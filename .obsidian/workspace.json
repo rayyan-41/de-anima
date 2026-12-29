@@ -13,16 +13,29 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Crises of the Self.md",
+                "file": "Science/Research @ Vizant/Foundations of Attention.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Crises of the Self"
+              "title": "Foundations of Attention"
+            }
+          },
+          {
+            "id": "e8310d09fb0e2715",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -200,10 +213,11 @@
       "graph:Open graph view": false
     }
   },
-  "active": "6de11e6d738c779d",
+  "active": "e8310d09fb0e2715",
   "lastOpenFiles": [
-    "Literature/_templates/Untitled.md",
+    "Science/Research @ Vizant/LR - Attention Is All You Need.md",
     "Crises of the Self.md",
+    "Literature/_templates/Untitled.md",
     "Literature/Reference/Quotes.md",
     "Literature/Reference/Lexicon.md",
     "Reason/The Julian Star and Intellectualism.md",
@@ -213,7 +227,6 @@
     "Reason/Whether pure reason can establish moral obligations without appeal to experience, revelation, or tradition (2).md",
     "Reason/Why mathematical elegance in physics so often turns out to track truth the unreasonable effectiveness of beautiful forma (2).md",
     "Science/Why mathematical elegance in physics so often turns out to track truth the unreasonable effectiveness of beautiful forma.md",
-    "Science/Research @ Vizant/LR - Attention Is All You Need.md",
     "Science/Research @ Vizant/Foundations of Attention.md",
     "Literature/_templates",
     "_tmp/agent_smoke_formatter.md",
